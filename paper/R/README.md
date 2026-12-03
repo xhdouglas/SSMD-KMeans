@@ -57,7 +57,7 @@ cd realdata
 Rscript analysis.R             # J(K) with three sets of starts, Paths 1 and 2, Tables 3-5 -> results/
 Rscript null_reference.R       # no-cluster references (slow)                              -> results/null_<tag>.csv
 Rscript figures.R              # J(K) against the no-cluster reference                     -> figures/JK_<tag>.png
-Rscript outcomes.R             # diabetes progression and breast cancer survival (Sections 4.6, S7.2)
+Rscript outcomes.R             # diabetes progression and breast cancer survival (Sections 4.6, S6)
 Rscript compare_with_python.R  # J(K) in R next to the published (Python) values
 ```
 
