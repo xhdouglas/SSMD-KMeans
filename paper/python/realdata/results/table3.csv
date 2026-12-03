@@ -1,0 +1,7 @@
+data,n,p,groups,min_ssmd,closest_pair,AUC,CV_SSMD
+Body dimensions,507,23,2,3.76,"male, female",1.000,3.47
+DNA methylation,217,5,3,8.45,"other, blood",1.000,6.13
+Dermatology,366,5,6,1.49,"seb. dermatitis, pityriasis rosea",0.932,1.37
+HCV,582,11,4,1.11,"hepatitis, fibrosis",0.866,-0.07
+Diabetes,442,7,none,–,,–,–
+Breast cancer,1068,5,none,–,,–,–

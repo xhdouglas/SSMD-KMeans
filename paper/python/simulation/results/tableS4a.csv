@@ -1,0 +1,9 @@
+,KM,GMM,SSMD-KM
+Reference,0.53,0.84,0.97
++5 noise variables,0.56,0.76,0.97
++20 noise variables,0.54,0.56,0.64
+One variable ×100,0.27,0.75,0.97
+Multivariate t (5 df),0.61,0.86,0.96
+Skew-normal,0.54,0.82,0.97
+5% outliers,0.5,0.51,0.66
+"n_k = 30, p = 20",0.02,0.02,0.11

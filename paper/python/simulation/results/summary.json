@@ -1,0 +1,480 @@
+{
+ "table2A": {
+  "k-means": {
+   "S1": 0.98,
+   "S2": 0.52,
+   "S3": 0.98,
+   "All": 0.83
+  },
+  "Standardized k-means": {
+   "S1": 0.96,
+   "S2": 0.46,
+   "S3": 0.96,
+   "All": 0.79
+  },
+  "LDA-k-means": {
+   "S1": 0.98,
+   "S2": 0.68,
+   "S3": 0.98,
+   "All": 0.88
+  },
+  "Gaussian mixture": {
+   "S1": 0.97,
+   "S2": 0.76,
+   "S3": 0.98,
+   "All": 0.9
+  },
+  "SSMD k-means": {
+   "S1": 0.93,
+   "S2": 0.93,
+   "S3": 0.93,
+   "All": 0.93
+  }
+ },
+ "table2B": {
+  "Elbow (scree)": {
+   "Rule": "Elbow (scree)",
+   "S1": 58,
+   "S2": 32,
+   "S3": 57,
+   "SSMD 3": 47,
+   "Sep.": 49,
+   "Well": 51,
+   "All": 49,
+   "MAE": 0.78,
+   "E2E_ARI": 0.72
+  },
+  "Silhouette": {
+   "Rule": "Silhouette",
+   "S1": 69,
+   "S2": 41,
+   "S3": 68,
+   "SSMD 3": 49,
+   "Sep.": 60,
+   "Well": 70,
+   "All": 60,
+   "MAE": 0.6,
+   "E2E_ARI": 0.76
+  },
+  "Calinski\u2013Harabasz": {
+   "Rule": "Calinski\u2013Harabasz",
+   "S1": 86,
+   "S2": 34,
+   "S3": 85,
+   "SSMD 3": 59,
+   "Sep.": 71,
+   "Well": 76,
+   "All": 69,
+   "MAE": 0.66,
+   "E2E_ARI": 0.76
+  },
+  "Gap statistic": {
+   "Rule": "Gap statistic",
+   "S1": 96,
+   "S2": 19,
+   "S3": 91,
+   "SSMD 3": 65,
+   "Sep.": 69,
+   "Well": 72,
+   "All": 69,
+   "MAE": 0.68,
+   "E2E_ARI": 0.72
+  },
+  "GMM-BIC": {
+   "Rule": "GMM-BIC",
+   "S1": 61,
+   "S2": 56,
+   "S3": 73,
+   "SSMD 3": 44,
+   "Sep.": 65,
+   "Well": 80,
+   "All": 63,
+   "MAE": 0.49,
+   "E2E_ARI": 0.79
+  },
+  "J(K) \u2265 3": {
+   "Rule": "J(K) \u2265 3",
+   "S1": 93,
+   "S2": 92,
+   "S3": 92,
+   "SSMD 3": 84,
+   "Sep.": 96,
+   "Well": 97,
+   "All": 92,
+   "MAE": 0.08,
+   "E2E_ARI": 0.91
+  }
+ },
+ "n_core": 8100,
+ "s2_ssmd3": {
+  "SSMD": 0.8522974899045055,
+  "KM": 0.34992415995439446,
+  "GMM": 0.604046688040968
+ },
+ "by_p": {
+  "KM": {
+   "2": 0.9437313412834294,
+   "5": 0.821271031040442,
+   "10": 0.7190174942921372
+  },
+  "SSMD": {
+   "2": 0.9488934690975382,
+   "5": 0.9462070003062412,
+   "10": 0.892978687341746
+  }
+ },
+ "byK_J3": {
+  "2": 90.03703703703704,
+  "3": 92.81481481481481,
+  "5": 94.48148148148148
+ },
+ "over": 121,
+ "under": 491,
+ "over_by": {
+  "K2p5": 1,
+  "K2p10": 4,
+  "K3p5": 2,
+  "K3p10": 9,
+  "K5p2": 7,
+  "K5p5": 16,
+  "K5p10": 82
+ },
+ "ssmd3_err": 425,
+ "ssmd3_under": 406,
+ "hi": {
+  "ok": 96.53703703703704,
+  "e2e": 0.9631441537227072
+ },
+ "popmin": {
+  "sep": {
+   "min": 4.033927008730059,
+   "max": 4.242640687119288
+  },
+  "ssmd3": {
+   "min": 2.999999999999997,
+   "max": 3.000000000000006
+  },
+  "well": {
+   "min": 5.331177622152552,
+   "max": 5.656854249492384
+  }
+ },
+ "hard": {
+  "SSMD": 0.49871327732563736,
+  "KM": 0.9309451717241717
+ },
+ "table1": {
+  "rows": [
+   {
+    "row": "Three true clusters",
+    "2": 6.43,
+    "3": 4.36,
+    "4": 2.64,
+    "5": 2.49,
+    "6": 2.45,
+    "7": 2.42,
+    "8": 2.4
+   },
+   {
+    "row": "No cluster structure (200 data sets)",
+    "2": 2.18,
+    "3": 2.24,
+    "4": 2.29,
+    "5": 2.32,
+    "6": 2.34,
+    "7": 2.35,
+    "8": 2.36
+   }
+  ],
+  "J2gtJ3": 91.0,
+  "khat3": 100,
+  "n": 100
+ },
+ "nullref": {
+  "n": 2000,
+  "ge3": 1,
+  "jmin": 1.8387563343341065,
+  "jmax": 3.015917388504781,
+  "p95max": 2.92,
+  "table": [
+   {
+    "n": 200,
+    "p": 2,
+    "data sets": 200,
+    "mean max J": 2.32,
+    "95th percentile max J": 2.44,
+    "largest J": 2.49
+   },
+   {
+    "n": 200,
+    "p": 5,
+    "data sets": 200,
+    "mean max J": 2.43,
+    "95th percentile max J": 2.52,
+    "largest J": 2.9
+   },
+   {
+    "n": 200,
+    "p": 10,
+    "data sets": 200,
+    "mean max J": 2.63,
+    "95th percentile max J": 2.73,
+    "largest J": 2.81
+   },
+   {
+    "n": 300,
+    "p": 2,
+    "data sets": 200,
+    "mean max J": 2.29,
+    "95th percentile max J": 2.4,
+    "largest J": 2.46
+   },
+   {
+    "n": 300,
+    "p": 5,
+    "data sets": 200,
+    "mean max J": 2.39,
+    "95th percentile max J": 2.46,
+    "largest J": 2.51
+   },
+   {
+    "n": 300,
+    "p": 10,
+    "data sets": 200,
+    "mean max J": 2.56,
+    "95th percentile max J": 2.63,
+    "largest J": 2.67
+   },
+   {
+    "n": 300,
+    "p": 25,
+    "data sets": 200,
+    "mean max J": 2.84,
+    "95th percentile max J": 2.92,
+    "largest J": 3.02
+   },
+   {
+    "n": 500,
+    "p": 2,
+    "data sets": 200,
+    "mean max J": 2.27,
+    "95th percentile max J": 2.35,
+    "largest J": 2.51
+   },
+   {
+    "n": 500,
+    "p": 5,
+    "data sets": 200,
+    "mean max J": 2.36,
+    "95th percentile max J": 2.42,
+    "largest J": 2.48
+   },
+   {
+    "n": 500,
+    "p": 10,
+    "data sets": 200,
+    "mean max J": 2.51,
+    "95th percentile max J": 2.56,
+    "largest J": 2.6
+   }
+  ]
+ },
+ "S4a": {
+  "Reference": {
+   "KM": 0.53,
+   "GMM": 0.84,
+   "SSMD-KM": 0.97
+  },
+  "+5 noise variables": {
+   "KM": 0.56,
+   "GMM": 0.76,
+   "SSMD-KM": 0.97
+  },
+  "+20 noise variables": {
+   "KM": 0.54,
+   "GMM": 0.56,
+   "SSMD-KM": 0.64
+  },
+  "One variable \u00d7100": {
+   "KM": 0.27,
+   "GMM": 0.75,
+   "SSMD-KM": 0.97
+  },
+  "Multivariate t (5 df)": {
+   "KM": 0.61,
+   "GMM": 0.86,
+   "SSMD-KM": 0.96
+  },
+  "Skew-normal": {
+   "KM": 0.54,
+   "GMM": 0.82,
+   "SSMD-KM": 0.97
+  },
+  "5% outliers": {
+   "KM": 0.5,
+   "GMM": 0.51,
+   "SSMD-KM": 0.66
+  },
+  "n_k = 30, p = 20": {
+   "KM": 0.02,
+   "GMM": 0.02,
+   "SSMD-KM": 0.11
+  }
+ },
+ "S4b": {
+  "Reference": {
+   "Elbow": 82.0,
+   "Gap": 24.0,
+   "GMM-BIC": 68.0,
+   "J >= 3": 100.0,
+   "E2E: elbow + KM": 0.52,
+   "E2E: J >= 3 + SSMD-KM": 0.97
+  },
+  "+5 noise variables": {
+   "Elbow": 92.0,
+   "Gap": 33.0,
+   "GMM-BIC": 5.0,
+   "J >= 3": 99.0,
+   "E2E: elbow + KM": 0.56,
+   "E2E: J >= 3 + SSMD-KM": 0.97
+  },
+  "+20 noise variables": {
+   "Elbow": 84.0,
+   "Gap": 41.0,
+   "GMM-BIC": 0.0,
+   "J >= 3": 48.0,
+   "E2E: elbow + KM": 0.53,
+   "E2E: J >= 3 + SSMD-KM": 0.6
+  },
+  "One variable \u00d7100": {
+   "Elbow": 69.0,
+   "Gap": 2.0,
+   "GMM-BIC": 49.0,
+   "J >= 3": 99.0,
+   "E2E: elbow + KM": 0.28,
+   "E2E: J >= 3 + SSMD-KM": 0.97
+  },
+  "Multivariate t (5 df)": {
+   "Elbow": 82.0,
+   "Gap": 20.0,
+   "GMM-BIC": 44.0,
+   "J >= 3": 57.0,
+   "E2E: elbow + KM": 0.62,
+   "E2E: J >= 3 + SSMD-KM": 0.9
+  },
+  "Skew-normal": {
+   "Elbow": 87.0,
+   "Gap": 23.0,
+   "GMM-BIC": 63.0,
+   "J >= 3": 94.0,
+   "E2E: elbow + KM": 0.55,
+   "E2E: J >= 3 + SSMD-KM": 0.96
+  },
+  "5% outliers": {
+   "Elbow": 53.0,
+   "Gap": 9.0,
+   "GMM-BIC": 4.0,
+   "J >= 3": 21.0,
+   "E2E: elbow + KM": 0.51,
+   "E2E: J >= 3 + SSMD-KM": 0.34
+  },
+  "n_k = 30, p = 20": {
+   "Elbow": 76.0,
+   "Gap": 0.0,
+   "GMM-BIC": 0.0,
+   "J >= 3": 87.0,
+   "E2E: elbow + KM": 0.01,
+   "E2E: J >= 3 + SSMD-KM": 0.1
+  }
+ },
+ "S4kh": {
+  "reference": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 100.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0
+  },
+  "noise5": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 99.0,
+   "4": 1.0,
+   "5": 0.0,
+   "6": 0.0
+  },
+  "noise20": {
+   "1": 26.0,
+   "2": 11.0,
+   "3": 48.0,
+   "4": 11.0,
+   "5": 4.0,
+   "6": 0.0
+  },
+  "scale100": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 99.0,
+   "4": 1.0,
+   "5": 0.0,
+   "6": 0.0
+  },
+  "t5": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 57.0,
+   "4": 36.0,
+   "5": 6.0,
+   "6": 1.0
+  },
+  "skew": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 94.0,
+   "4": 6.0,
+   "5": 0.0,
+   "6": 0.0
+  },
+  "outliers": {
+   "1": 22.0,
+   "2": 40.0,
+   "3": 21.0,
+   "4": 17.0,
+   "5": 0.0,
+   "6": 0.0
+  },
+  "small": {
+   "1": 0.0,
+   "2": 5.0,
+   "3": 87.0,
+   "4": 8.0,
+   "5": 0.0,
+   "6": 0.0
+  }
+ },
+ "S5": {
+  "rows": [
+   {
+    "null": "spherical",
+    "Elbow (scree)": 100,
+    "Silhouette": 100,
+    "Calinski\u2013Harabasz": 100,
+    "Gap statistic": 0,
+    "GMM-BIC": 0,
+    "J(K) \u2265 3": 0
+   },
+   {
+    "null": "correlated",
+    "Elbow (scree)": 100,
+    "Silhouette": 100,
+    "Calinski\u2013Harabasz": 100,
+    "Gap statistic": 0,
+    "GMM-BIC": 0,
+    "J(K) \u2265 3": 0
+   }
+  ],
+  "mean_max": 2.3938004409139757,
+  "max": 2.4931813906370826
+ }
+}

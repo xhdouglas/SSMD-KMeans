@@ -1,0 +1,3 @@
+null,Elbow (scree),Silhouette,Calinski–Harabasz,Gap statistic,GMM-BIC,J(K) ≥ 3
+spherical,100,100,100,0,0,0
+correlated,100,100,100,0,0,0

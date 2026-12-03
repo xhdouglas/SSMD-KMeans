@@ -1,0 +1,6 @@
+Method,S1,S2,S3,All
+k-means,0.98,0.52,0.98,0.83
+Standardized k-means,0.96,0.46,0.96,0.79
+LDA-k-means,0.98,0.68,0.98,0.88
+Gaussian mixture,0.97,0.76,0.98,0.9
+SSMD k-means,0.93,0.93,0.93,0.93

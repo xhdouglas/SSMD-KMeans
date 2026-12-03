@@ -1,0 +1,17 @@
+data,metric,J>=3,Elbow,Silhouette,CH,Gap,BIC
+Body dimensions,K,2,2,2,2,4,1
+Body dimensions,min_ssmd,4.01,2.46,2.46,2.46,2.04,–
+Body dimensions,homogeneity,0.87,0.43,0.43,0.43,0.75,0.00
+DNA methylation,K,8,6,6,6,1,10
+DNA methylation,min_ssmd,3.39,3.64,3.64,3.64,–,n.d.
+DNA methylation,homogeneity,0.89,0.94,0.94,0.94,0.00,1.00
+Dermatology,K,5,5,5,7,1,5
+Dermatology,min_ssmd,4.16,4.00,4.00,1.84,–,3.94
+Dermatology,homogeneity,0.78,0.84,0.84,0.85,0.00,0.86
+HCV,K,3,3,2,3,1,2
+HCV,min_ssmd,4.28,2.10,4.16,2.10,–,2.19
+HCV,homogeneity,0.66,0.42,0.36,0.42,0.00,0.58
+Diabetes,K,1,2,2,2,2,1
+Diabetes,min_ssmd,–,2.17,2.17,2.17,2.17,–
+Breast cancer,K,2,4,2,4,1,4
+Breast cancer,min_ssmd,4.85,2.24,4.49,2.24,–,2.11

@@ -1,0 +1,17 @@
+Diabetes (n = 442)
+  Path 1 subgroups (K = 3): sizes [186, 146, 110], mean progression [147, 111, 215]
+  one-way ANOVA p = 7.2e-30
+  R^2: subgroups 0.26; two k-means clusters (elbow, silhouette, CH, gap) 0.31; seven measurements 0.50
+
+Breast cancer (n = 1068); Path 2 subgroup of 186 tumours
+  ESR1 < 4: 181 of the subgroup, 86 of the others; ERBB2 > 8: 4 and 159
+  median ESR1 1.1 vs 7.1; median FOXC1 6.5 vs 2.6; median age 54 vs 59
+  stage III or IV: 16% of the subgroup, 27% of the others
+  with follow-up: 1047 (subgroup 184, deaths 27; others 863, deaths 120)
+  log-rank p (whole follow-up) = 0.73
+  proportional hazards for the subgroup (scaled Schoenfeld residuals, log time): p = 0.008
+  adjusted HR, first 2 years: 3.06 (95% CI 1.51-6.22), p = 0.002
+  adjusted HR, first 3 years: 2.48 (95% CI 1.43-4.31), p = 0.001
+  adjusted HR, first 5 years: 1.92 (95% CI 1.18-3.13), p = 0.008
+  adjusted HR after the third year (n = 418): 0.48 (95% CI 0.23-1.01), p = 0.052
+  unadjusted HR, first 3 years: 1.64 (95% CI 0.96-2.80), p = 0.072
