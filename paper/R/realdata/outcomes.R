@@ -1,4 +1,4 @@
-# Outcomes not used in forming the subgroups (Sections 4.6 and S7.2): diabetes progression by the Path 1 subgroups
+# Outcomes not used in forming the subgroups (Sections 4.6 and S6): diabetes progression by the Path 1 subgroups
 # (K = 3) and overall survival of the breast cancer subgroup (Path 2).  Requires results/<tag>_path.rds from analysis.R.
 #
 #   Rscript outcomes.R
