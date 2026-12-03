@@ -1,4 +1,4 @@
-"""Outcomes not used in forming the subgroups (Sections 4.6 and S7.2).
+"""Outcomes not used in forming the subgroups (Sections 4.6 and S6).
 
 Diabetes: disease progression one year after baseline by the three Path 1 subgroups (K = 3); variance explained (R^2)
 by the subgroups, by the two k-means clusters of the comparison rules and by the seven measurements as continuous

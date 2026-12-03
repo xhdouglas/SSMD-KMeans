@@ -1,4 +1,4 @@
-"""Sensitivity of the breast cancer subgroup to the number of genes and of principal components (Sections 4.6 and S7.2):
+"""Sensitivity of the breast cancer subgroup to the number of genes and of principal components (Sections 4.6 and S6):
 J(2) and J(3) of SSMD k-means (120 starts, greedy refinement) with 1,000 or 5,000 genes (five PCs) and with three or
 eight PCs (2,000 genes), and the overlap of the smaller cluster with the 186-tumour subgroup of the main analysis.
 
