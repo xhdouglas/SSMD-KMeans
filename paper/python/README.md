@@ -58,7 +58,7 @@ Check that the 95th percentile of `ref.max(1)` is below the threshold c before u
 | `ssmdkmeans/api.py` | `ssmd_kmeans`, `ssmd_path`, `pairwise_ssmd`, `null_reference`. |
 | `ssmdkmeans/rules.py` | Comparison methods and rules: k-means, LDA-k-means, Gaussian mixture; elbow (Kneedle), silhouette, Calinski–Harabasz, gap, BIC. |
 | `simulation/` | Simulation study (Section 3; Supplementary Sections S1–S5). |
-| `realdata/` | Application to six biomedical data sets (Section 4; Supplementary Section S7). |
+| `realdata/` | Application to six biomedical data sets (Section 4; Supplementary Section S6). |
 
 ## Reproducing the paper
 
@@ -92,7 +92,7 @@ uses four). The core design takes about 4 CPU-hours. The raw results of the pape
 | `results/tableS4a.csv`, `results/tableS4b.csv`, `results/tableS5.csv` | Supplementary Tables S4a, S4b, S5 |
 | `results/summary.txt` | every other number quoted in Section 3 and Supplementary Sections S3–S5 |
 
-### Biomedical data (Section 4, Tables 3–5, Figures 3–8; Supplementary Section S7, Figure S3)
+### Biomedical data (Section 4, Tables 3–5, Figures 3–8; Supplementary Section S6, Figure S3)
 
 ```bash
 cd realdata
@@ -101,8 +101,8 @@ python null_reference.py   # no-cluster references              -> results/null_
 python figures.py          # Figures 3-7                        -> figures/fig_<tag>.png
 python figure8_brca.py     # Figure 8
 python figures_supp.py     # Supplementary Figure S3
-python outcomes.py         # Section 4.6 and S7.2: outcomes     -> results/outcomes.txt
-python brca_sensitivity.py # Section S7.2: genes and PCs         -> results/brca_sensitivity.csv
+python outcomes.py         # Section 4.6 and S6: outcomes       -> results/outcomes.txt
+python brca_sensitivity.py # Section S6: genes and PCs           -> results/brca_sensitivity.csv
 ```
 
 The processed data are in `realdata/data/`; `prepare_data.py` rebuilds them from the public sources (body dimensions:
