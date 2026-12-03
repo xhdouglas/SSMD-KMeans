@@ -1,0 +1,5 @@
+"data","n","p","min_ssmd","pair","AUC","CV_SSMD"
+"Body dimensions","507","23","3.76","male, female","1.000","3.51"
+"DNA methylation","217","5","8.45","other, blood","1.000","5.95"
+"Dermatology","366","5","1.49","seb. dermatitis, pityriasis rosea","0.932","1.39"
+"HCV","582","11","1.11","hepatitis, fibrosis","0.866","0.15"

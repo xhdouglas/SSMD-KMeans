@@ -1,0 +1,14 @@
+Package: ssmdkmeansPaper
+Type: Package
+Title: SSMD k-Means: Discovering Separable Subgroups and Their Number
+Version: 1.0.0
+Authors@R: person("Xiaohua Douglas", "Zhang", role = c("aut", "cre"), email = "xiaohua.zhang@uky.edu")
+Description: SSMD k-means clustering with the strictly standardized mean difference (SSMD) as the criterion:
+    affine-invariant starts, SSMD (Mahalanobis) assignment, objective J = minimum pairwise maximized SSMD,
+    greedy refinement, the threshold rule K-hat = max{K : J(K) >= c} and its no-cluster reference distribution,
+    with the comparison rules used in the paper (elbow, silhouette, Calinski-Harabasz, gap, BIC).
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: Rcpp, stats, cluster, mclust
+LinkingTo: Rcpp
+Suggests: survival

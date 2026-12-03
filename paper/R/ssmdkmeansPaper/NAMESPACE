@@ -1,0 +1,4 @@
+useDynLib(ssmdkmeansPaper, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+export(whiten, ics_coords, start_frames, ssmd_kmeans, min_ssmd, pairwise_ssmd, ssmd_path,
+       null_reference, kneedle, gap_statistic, select_rules, J_cpp)
