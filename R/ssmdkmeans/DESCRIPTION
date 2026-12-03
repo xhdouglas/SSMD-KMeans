@@ -1,0 +1,28 @@
+Package: ssmdkmeans
+Type: Package
+Title: SSMD k-Means: Discovering Separable Subgroups and Their Number
+Version: 1.1.0
+Date: 2026-12-01
+Authors@R: person(given = c("Xiaohua", "Douglas"), family = "Zhang", role = c("aut", "cre", "cph"),
+    email = "douglas.zhang@uky.edu")
+Description: Clusters data so that every pair of subgroups is separated by an
+    optimal linear score, with the separation measured by the strictly
+    standardized mean difference (SSMD), whose normal-theory area under the
+    ROC curve is the standard normal distribution function of the SSMD. The
+    algorithm uses affine-invariant k-means++ starts, assignment by SSMD
+    (Mahalanobis distance with the pooled within-cluster covariance), the
+    minimum over pairs of clusters of the maximized SSMD as its objective, and
+    a greedy single-observation refinement. Two paths are provided: forming a
+    preset number of subgroups and reporting which pairs can be discriminated,
+    and finding the largest number of subgroups in which every pair reaches a
+    preset SSMD, together with a simulated no-cluster reference distribution of
+    the objective. A report function writes a multi-panel figure and tables for
+    data with or without known groups.
+License: MIT + file LICENSE
+URL: https://github.com/xhdouglas
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: Rcpp, stats, utils, graphics, grDevices, parallel
+LinkingTo: Rcpp
+Suggests: openxlsx
+NeedsCompilation: yes

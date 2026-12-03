@@ -1,0 +1,6 @@
+useDynLib(ssmdkmeans, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+export(whiten, ics_coords, start_frames, ssmd_kmeans, min_ssmd, pairwise_ssmd, ssmd_path, null_reference, J_cpp)
+export(ssmd_report, make_tables, plot_report, save_report_figure, known_group_separation, project_pair, ari,
+       homogeneity, load_example)
+S3method(print, ssmd_report)

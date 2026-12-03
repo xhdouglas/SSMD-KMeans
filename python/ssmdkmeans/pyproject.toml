@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssmdkmeans"
+version = "1.1.0"
+description = "SSMD k-means: discovering separable subgroups and their number, with a report (figure and tables) for your own data"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Xiaohua Douglas Zhang", email = "douglas.zhang@uky.edu"}]
+maintainers = [{name = "Xiaohua Douglas Zhang", email = "douglas.zhang@uky.edu"}]
+keywords = ["clustering", "k-means", "SSMD", "number of clusters", "precision medicine", "subgroups"]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "scipy>=1.9", "pandas>=1.5", "scikit-learn>=1.2", "matplotlib>=3.6", "joblib>=1.2"]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3",
+               "Topic :: Scientific/Engineering :: Bio-Informatics", "Topic :: Scientific/Engineering :: Mathematics",
+               "Intended Audience :: Science/Research", "Operating System :: OS Independent"]
+
+[project.optional-dependencies]
+fast = ["numba>=0.57"]
+excel = ["openpyxl>=3.0"]
+test = ["pytest>=7"]
+all = ["numba>=0.57", "openpyxl>=3.0"]
+
+[project.scripts]
+ssmdkmeans-report = "ssmdkmeans.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/xhdouglas"
+
+[tool.setuptools]
+packages = ["ssmdkmeans", "ssmdkmeans.data"]
+
+[tool.setuptools.package-data]
+"ssmdkmeans.data" = ["*.csv"]
